@@ -567,4 +567,5 @@ SCHEME = {
     '450305': {'name': 'メッシュグレイ　トート', 'type': 'promotion'},
     '448086': {'name': '手提げピンクM', 'type': 'promotion'},
     '246071': {'name': 'コチャママアクアメイト', 'type': 'promotion'},
+    '447286': {'name': 'アイシャドーチップ（大）３個', 'type': 'promotion'},
 }
